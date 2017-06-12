@@ -47,8 +47,28 @@ The employees button display the employees page where you manage your employees:
 
 ![employees](https://user-images.githubusercontent.com/18742814/27051018-7b479ebe-4fac-11e7-88f2-7e0d148a8616.png)
 
+## Action buttons
+The work management page displays three action buttons.
+
+![action](https://user-images.githubusercontent.com/18742814/27055474-7e5e23a6-4fbc-11e7-9512-7022aaa50996.png)
+
+The start button changes the status of the task from "Registered" to "Started" while the end button marks the status as "Finished". The update button opens a new window where you can update/change your task information.
+
+![update](https://user-images.githubusercontent.com/18742814/27055792-7bb160a4-4fbd-11e7-9f58-1d111413fce5.png)
+
+At the bottom of the page you can chat in real time with other people who are logged. Messages are also notified in the homepage under the last comments section.
+
+![chat](https://user-images.githubusercontent.com/18742814/27055799-8199f382-4fbd-11e7-9851-7334cc9c3bab.png)
+
 ## Further Features
 Every page has the homepage and logout buttons and also shows the username of the person logged.
 
 ![features](https://user-images.githubusercontent.com/18742814/27051125-e42af1ce-4fac-11e7-860f-1e3619ef6d12.png)
 
+## Future Development
+The system is not completed yet. Further elements must added such as:
+* In the search section a control system must be added to make sure that the end date is equal to or after the start date
+* The current date format (yyyy-mm-dd), which has been imported from MySQL, must be converted to the UK format (dd-mm-yyyy)
+* Improve the overall graphics of the application
+
+These aspects will be addressed in the next few days and please create an issue if you want to submit bugs or any other aspect you would like to be improved.
